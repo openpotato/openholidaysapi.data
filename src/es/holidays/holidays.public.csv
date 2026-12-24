@@ -340,3 +340,44 @@ b9df5697-24af-4d19-afd6-9ffc754387be;ES;2026-12-07;;Public;Regional;AR,CB,MC,MD,
 a9d715d2-dd3a-48f7-8942-4e74b20c25dc;ES;2026-12-08;;Public;National;;ES Inmaculada Concepción,CA Immaculada Concepció,EN Immaculate Conception,DE Mariä Empfängnis
 c28833fa-7679-4a40-8a51-a7123bbf60a5;ES;2026-12-25;;Public;National;;ES Navidad,CA Nadal,EN Christmas Day,DE Weihnachtstag
 e9818a6b-4610-474a-bd75-66879f6e30be;ES;2026-12-26;;Public;Regional;CT,IB;ES San Esteban,CA Sant Esteve,EN St Stephen's Day,DE Stefanstag
+57dc46b9-fa65-4582-9320-b7395f9ae7a6;ES;2027-01-01;;Public;National;;ES Año Nuevo,CA Any Nou,EN New Year's Day,DE Neujahr
+0d00461e-8833-412c-9cf0-70a1fdee3f7d;ES;2027-01-06;;Public;Regional;;ES Epifanía del Señor,CA Epifania del Senyor,EN Epiphany,DE Dreikönigstag
+9d20d94d-7490-45e8-90e0-bc43bbb0f1f1;ES;2027-02-02;;Public;Local;CN-SC-TE;ES Virgen de la Candelaria,CA Verge de la Candelaria,DE Fest der Jungfrau von Candelaria
+eda79c36-8b58-4e23-bb1c-394d999f07d6;ES;2027-03-01;;Public;Regional;AN;ES Día de Andalucía,CA Dia d'Andalusia,EN Andalusia Day,DE Andalusien-Tag
+66833e05-3be2-4ce7-b3b9-f92a3d43e025;ES;2027-03-01;;Public;Regional;IB;ES Día de las Illes Balears,CA Dia de les Illes Balears,EN Regional Holiday on the Balearic Islands,DE Regionaler Feiertag auf den Balearen
+aa389c04-9066-43ce-88de-e24a8ba08b83;ES;2027-03-10;;Public;Local;ML;ES Fiesta del fin del Ramadán (Eid al-Fitr),CA Festa de la fi del Ramadà (Eid al-Fitr),DE Ende des Ramadan (Eid al-Fitr),EN End of Ramadan (Eid al-Fitr)
+0927e646-08b7-4f9f-a1d0-3bb8a8ab712f;ES;2027-03-19;;Public;Regional;GA,MC,MD,NC,VC;ES Día de San José,CA Dia de Sant Josep,EN St Joseph's Day,DE Josefstag
+3e8e210e-535b-440b-8243-cb0d7f05795a;ES;2027-03-25;;Public;Regional;AN,AR,AS,CB,CE,CL,CM,CN,EX,GA,IB,MC,MD,ML,NC,PV,RI;ES Jueves Santo,CA Dijous Sant,EN Maundy Thursday,DE Gründonnerstag
+f66c14ac-0012-4f44-beab-03b1b0bf5b5d;ES;2027-03-26;;Public;National;;ES Viernes Santo,CA Divendres Sant,EN Good Friday,DE Karfreitag
+68de4f34-7ac3-40c9-8d9e-4ef3a7376aa7;ES;2027-03-29;;Public;Regional;CT,IB,NC,PV,RI,VC;ES Lunes de Pascua,CA Dilluns de Pasqua,EN Easter Monday,DE Ostermontag
+c4b9ebeb-bc9e-48a8-8cfc-85d7006c544b;ES;2027-04-23;;Public;Regional;AR;ES Día de Aragón,CA Dia d'Aragó,EN Aragon Day,DE Aragonien-Tag
+e7316689-d3fa-4b6c-b48b-eec08a8bb333;ES;2027-04-23;;Public;Regional;CL;ES Día de Castilla y León,CA Festa de Castella i Lleó,EN Regional Holiday in Castile and León,DE Regionaler Feiertag in Kastilien-León
+f35ad882-cca9-4ebe-a39f-8eb13f96def3;ES;2027-05-01;;Public;National;;ES Día del Trabajador,CA Dia del Treball,EN Labour Day,DE Tag der Arbeit
+6accb132-8383-4489-bcfb-9ce2c8f07fec;ES;2027-05-17;;Public;Regional;GA;ES Día de las Letras Gallegas,CA Dia de les Lletres Gallegues,EN Galician Letters Day,DE Tag der galizischen Literatur
+c783ac78-470a-48d3-8df2-52834e18eaac;ES;2027-05-17;;Public;Regional;CE,ML;ES Fiesta del Sacrificio (Eid al-Adha),CA Festa del Sacrifici (Eid al-Adha),DE Opferfest (Eid al-Adha),EN Feast of Sacrifice (Eid al-Adha)
+1abb38a2-9b4a-4384-b327-30fe60988bfd;ES;2027-05-27;;Public;Regional;CM;ES Corpus Christi,CA Corpus Christi,EN Corpus Christi,DE Fronleichnam
+9ffa1565-8272-4892-81a2-2caabf14d4ac;ES;2027-05-31;;Public;Regional;CM;ES Día de Castilla-La Mancha,CA Dia de Castella-la Manxa,EN Regional Holiday in Castilla-La Mancha,DE Regionaler Feiertag in Kastilien-La Mancha
+bd6f0141-ba37-4f09-a216-ca02f157f64a;ES;2027-06-09;;Public;Regional;MC;ES Día de la Región de Murcia,CA Dia de la Regió de Múrcia,EN Regional Holiday in Murcia,DE Regionaler Feiertag in Murcia
+70017e3b-ab41-4b65-bccd-284ac2e06bc6;ES;2027-06-09;;Public;Regional;RI;ES Día de La Rioja,CA Dia de La Rioja,EN Regional Holiday in La Rioja,DE Regionaler Feiertag in La Rioja
+10acc34b-7b08-4ff0-9fad-a579e46a3b4e;ES;2027-06-24;;Public;Regional;CT;ES San Juan,CA Sant Joan,EN St John's Day,DE Johannistag
+8d95ef29-3e4e-4f30-945b-8c9f49b8e622;ES;2027-07-28;;Public;Regional;CB;ES Día de las Instituciones de Cantabria,CA Dia de les Institucions,EN Cantabrian Institutions Day,DE Tag der kantabrischen Institutionen
+cd169181-7ac0-4b47-aa63-c21bce2cf0fd;ES;2027-08-05;;Public;Regional;CE;ES Nuestra Señora de África,CA La nostra Senyora d'Àfrica
+00fd5610-fcfc-4234-bd59-3842bf47f646;ES;2027-08-05;;Public;Local;CN-SC-LP;ES Nuestra Señora de Las Nieves,CA La nostra Senyora de les Neus
+adc43648-3423-4700-a0c6-b02242b7f298;ES;2027-08-16;;Public;Regional;AN,AR,AS,CL,CN,MD;ES Lunes siguiente a la Asunción de la Virgen,CA Dilluns següent a l'Assumpció de la Verge,EN Monday following the Assumption of Mary,DE Montag nach Mariä Himmelfahrt
+8682a16e-d4c2-4708-abaf-87eea8bbc4bf;ES;2027-09-08;;Public;Regional;AS;ES Día de Asturias,CA Festiu d'Astúries,EN Asturias Day,DE Asturien-Tag
+c8bc566d-133b-4e82-9ae5-f718912359fc;ES;2027-09-08;;Public;Regional;EX;ES Día de Extremadura,CA Festiu d'Extremadura,EN Regional Holiday in Extremadura,DE Regionaler Feiertag in Extremadura
+b541b12d-2f5e-4eb3-92ba-c3756dff9b44;ES;2027-09-08;;Public;Local;CN-LP-GC;ES Nuestra Señora del Pino,CA La nostra Senyora del Pi,DE Fest Unserer Lieben Frau vom Pino
+7823289f-0e93-404c-966a-2daca37f1686;ES;2027-09-11;;Public;Regional;CT;ES Fiesta Nacional de Cataluña,CA Diada Nacional de Catalunya,EN National Day of Catalonia,DE Nationalfeiertag Katalonien
+773b52ea-327a-4e3f-97d0-3887ffce713e;ES;2027-09-15;;Public;Regional;CB;ES La Bien Aparecida,CA La Bé Apareguda,EN Regional Holiday in Cantabria,DE Regionaler Feiertag in Kantabrien
+def1fa6d-a2d4-42e9-9274-8b3ff1f9d7c1;ES;2027-09-15;;Public;Local;CN-LP-LA;ES Nuestra Señora de Los Volcanes,CA La nostra Senyora dels Volcans
+81814d4a-5c63-4cf5-97fe-7cd2b4ccbabd;ES;2027-09-17;;Public;Local;CN-LP-FV;ES Nuestra Señora de la Peña,CA La nostra Senyora de la Penya
+ee16e53b-4204-4265-ac95-44f5d592badd;ES;2027-09-24;;Public;Local;CN-SC-EH;ES Nuestra Señora de Los Reyes,CA La nostra Senyora dels Reis
+4a4ef9e1-bf40-4d47-9bc0-c41b22f615fd;ES;2027-10-04;;Public;Local;CN-SC-LG;ES Nuestra Señora de Guadalupe,CA La nostra Senyora de Guadalupe
+4f00c5db-4efc-41f1-bfbc-8ce604b1da3f;ES;2027-10-07;;Public;Regional;PV;ES Aniversario del Primer Gobierno Vasco,CA Aniversari del Primer Govern Basc,EN Anniversary of the First Basque Government,DE Jahrestag der ersten baskischen Regierung
+7bd13a3b-eba4-4a45-a297-6906cf777a11;ES;2027-10-09;;Public;Regional;VC;ES Día de la Comunitat Valenciana,CA Dia de la Comunitat Valenciana,EN Regional Holiday in Valencia,DE Regionaler Feiertag in Valencia
+bd255c6e-3ce8-4502-a7a5-fec72438fb86;ES;2027-10-11;;Public;Regional;EX;ES Sustitución de la Asunción de la Virgen,CA Substitució de l'Assumpció de la Mare de Déu,EN Substitute holiday for the Assumption of Mary,DE Ersatzfeiertag für Mariä Himmelfahrt
+b78045ba-7978-47c0-bd5e-02f51b3d142c;ES;2027-10-12;;Public;National;;ES Fiesta Nacional de España,CA Diada Nacional d'Espanya,EN Spanish National Day,DE Spanischer Nationalfeiertag
+d4a57b55-ee8e-4f22-95eb-cfdb724cba0a;ES;2027-11-01;;Public;National;;ES Todos los Santos,CA Tots Sants,EN All Saints' Day,DE Allerheiligen
+7545cf31-eb2c-45d3-b473-e7bd77945cef;ES;2027-12-06;;Public;National;;ES Día de la Constitución Española,CA Dia de la Constitució Espanyola,EN Constitution Day,DE Tag der spanischen Verfassung
+4a608111-ab54-48a9-aae9-fedbe8c2b7b7;ES;2027-12-08;;Public;National;;ES Inmaculada Concepción,CA Immaculada Concepció,EN Immaculate Conception,DE Mariä Empfängnis
+1c3bcb33-3cc4-4f09-b6c1-e93383a10ec5;ES;2027-12-25;;Public;National;;ES Navidad,CA Nadal,EN Christmas Day,DE Weihnachtstag
